@@ -156,11 +156,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Buildxact Domain Security](https://apis.io/security/buildxact/buildxact-domain-security/)
 - [Buildxact Vulnerability Disclosure](https://apis.io/security/buildxact/buildxact-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Buildxact Plans Pricing](https://apis.io/plans/buildxact/buildxact-plans-pricing/)
+- [Buildxact Price Estimates](https://apis.io/plans/buildxact/buildxact-price-estimates/)
 
 #### Rate limits (1)
 
@@ -179,25 +180,29 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.buildxact.com)
+- [Documentation](https://developer.buildxact.com/)
+- [Getting started](https://help.buildxact.com/en/articles/14466232-getting-started-with-buildxact-monday)
 - [Pricing](https://www.buildxact.com/us/pricing/)
+- [Sign up](https://app.buildxact.com/us/signupexp.html)
 - [Blog](https://www.buildxact.com/us/blog/)
-- [Terms of service](https://www.buildxact.com/au/terms-of-use/)
+- [Terms of service](https://www.buildxact.com/us/terms-and-conditions/)
 - [Privacy policy](https://www.buildxact.com/au/privacy-policy/)
+- [Status](https://status.buildxact.com/)
 
 ## API Evangelist rating
 
-**Kin Score 47.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 66.7 |
+| Contract quality | 67.2 |
 | Contract governance | 27.3 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 39.3 |
-| Access clarity | 50.0 |
+| Access clarity | 59.6 |
 
-**Agent readiness 21.7** — agent-aware
+**Agent readiness 43.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -205,23 +210,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
